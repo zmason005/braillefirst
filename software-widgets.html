@@ -5,6 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Software and Widgets - Braille-First</title>
     <link rel="stylesheet" href="https://braillefirst.com/style.css">
+    <style>
+        *:focus-visible {
+            outline: 4px solid #66FCF1 !important;
+            outline-offset: 2px !important;
+        }
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #66FCF1;
+            padding: 8px;
+            z-index: 100;
+        }
+        .skip-link:focus { top: 0; }
+    </style>
 </head>
 <body>
 
@@ -14,6 +29,7 @@
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="software-widgets.html" aria-current="page">Software and Widgets</a></li>
+            <li><a href="services.html">Transcription Services</a></li>
             <li><a href="aura.html">AURA</a></li>
             <li><a href="about.html">About</a></li>
         </ul>

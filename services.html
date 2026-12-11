@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transcription Services - Braille-First</title>
+    <meta name="description" content="Braille-First connects schools, agencies, publishers, and businesses with certified braille transcribers. Request a transcription or join our transcriber network.">
+    <link rel="stylesheet" href="https://braillefirst.com/style.css">
+    <style>
+        *:focus-visible {
+            outline: 4px solid #66FCF1 !important;
+            outline-offset: 2px !important;
+        }
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #66FCF1;
+            padding: 8px;
+            z-index: 100;
+        }
+        .skip-link:focus { top: 0; }
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <nav class="main-nav" aria-label="Primary">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="software-widgets.html">Software and Widgets</a></li>
+            <li><a href="services.html" aria-current="page">Transcription Services</a></li>
+            <li><a href="aura.html">AURA</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <header role="banner">
+        <h1>Transcription Services</h1>
+        <div class="custom-content">
+            <p>Braille-First connects you with certified braille transcribers, so you don't have to search for one yourself.</p>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <section class="card app-card" aria-labelledby="how-title">
+            <h2 id="how-title">How it works</h2>
+            <ol class="steps">
+                <li><strong>Tell us what you need.</strong> Send a request describing your project, the braille code, and your deadline.</li>
+                <li><strong>We make the match.</strong> We connect you with a certified transcriber suited to the work.</li>
+                <li><strong>You receive finished braille.</strong> The transcriber delivers the work, and we help keep the process on track.</li>
+            </ol>
+            <p class="notice">Braille-First coordinates the match. Transcription is performed by independent, certified professionals in our network.</p>
+        </section>
+
+        <section class="card app-card" aria-labelledby="matches-title">
+            <h2 id="matches-title">What we can match</h2>
+            <ul class="plain-list">
+                <li><strong>Educational materials:</strong> class handouts, worksheets, textbooks, and exams in literary braille.</li>
+                <li><strong>Math and science:</strong> materials that need Nemeth Code transcription.</li>
+                <li><strong>Public and business materials:</strong> menus, forms, notices, signage, and other everyday documents.</li>
+                <li><strong>Books and longer works:</strong> for publishers, libraries, and authors.</li>
+            </ul>
+            <p>Not sure what your project needs? Describe it in the request form, and we will help you figure it out.</p>
+        </section>
+
+        <section id="request" class="card app-card" aria-labelledby="request-title">
+            <h2 id="request-title">Request a transcription</h2>
+            <p>Fill out the form and we will follow up with next steps and a quote. Pricing is set per project. Please do not include student names or other private information here. We will arrange a secure way to share files.</p>
+            <form action="https://formspree.io/f/mdayjajr" method="POST">
+                <input type="hidden" name="request_type" value="Client transcription request">
+
+                <div class="field-container">
+                    <label for="client-name">Your name (required):</label>
+                    <input type="text" id="client-name" name="name" autocomplete="name" required aria-required="true">
+                </div>
+
+                <div class="field-container">
+                    <label for="client-org">Organization (optional):</label>
+                    <input type="text" id="client-org" name="organization" autocomplete="organization">
+                </div>
+
+                <div class="field-container">
+                    <label for="client-email">Email (required):</label>
+                    <input type="email" id="client-email" name="email" autocomplete="email" placeholder="email@example.com" required aria-required="true">
+                </div>
+
+                <div class="field-container">
+                    <label for="client-type">Type of project (required):</label>
+                    <select id="client-type" name="project_type" required aria-required="true">
+                        <option value="">Choose one</option>
+                        <option>Educational materials</option>
+                        <option>Math or science (Nemeth)</option>
+                        <option>Public or business materials</option>
+                        <option>Book or longer work</option>
+                        <option>Not sure</option>
+                    </select>
+                </div>
+
+                <div class="field-container">
+                    <label for="client-size">Approximate size, such as number of pages (optional):</label>
+                    <input type="text" id="client-size" name="size">
+                </div>
+
+                <div class="field-container">
+                    <label for="client-deadline">Deadline (optional):</label>
+                    <input type="date" id="client-deadline" name="deadline">
+                </div>
+
+                <div class="field-container">
+                    <label for="client-details">Project details (required):</label>
+                    <textarea id="client-details" name="message" rows="5" required aria-required="true"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Send Request</button>
+            </form>
+        </section>
+
+        <section id="transcribers" class="card app-card" aria-labelledby="join-title">
+            <h2 id="join-title">Join our transcriber network</h2>
+            <p>Are you a certified braille transcriber? Newly certified transcribers are welcome. We are building a network and will contact you when projects match your skills. We aim to connect you with paid work as it becomes available.</p>
+            <form action="https://formspree.io/f/mdayjajr" method="POST">
+                <input type="hidden" name="request_type" value="Transcriber sign-up">
+
+                <div class="field-container">
+                    <label for="tr-name">Your name (required):</label>
+                    <input type="text" id="tr-name" name="name" autocomplete="name" required aria-required="true">
+                </div>
+
+                <div class="field-container">
+                    <label for="tr-email">Email (required):</label>
+                    <input type="email" id="tr-email" name="email" autocomplete="email" placeholder="email@example.com" required aria-required="true">
+                </div>
+
+                <div class="field-container">
+                    <label for="tr-certs">Certifications held, such as Literary Braille or Nemeth Code (required):</label>
+                    <input type="text" id="tr-certs" name="certifications" required aria-required="true">
+                </div>
+
+                <div class="field-container">
+                    <label for="tr-date">Year first certified (optional):</label>
+                    <input type="text" id="tr-date" name="year_certified" inputmode="numeric">
+                </div>
+
+                <div class="field-container">
+                    <label for="tr-avail">Availability (optional):</label>
+                    <input type="text" id="tr-avail" name="availability" placeholder="For example: 10 hours a week">
+                </div>
+
+                <div class="field-container">
+                    <label for="tr-about">Anything else we should know (optional):</label>
+                    <textarea id="tr-about" name="message" rows="4"></textarea>
+                </div>
+
+                <p>We will ask you for proof of certification before matching you with any project.</p>
+
+                <button type="submit" class="btn-submit">Join the Network</button>
+            </form>
+        </section>
+
+        <section class="card app-card" aria-labelledby="faq-title">
+            <h2 id="faq-title">Frequently asked questions</h2>
+
+            <details>
+                <summary>Does Braille-First do the transcription itself?</summary>
+                <p>No. We match your project with an independent, certified transcriber and help coordinate the work.</p>
+            </details>
+
+            <details>
+                <summary>How are transcribers vetted?</summary>
+                <p>We ask every transcriber for proof of certification before they join our network.</p>
+            </details>
+
+            <details>
+                <summary>How much does it cost?</summary>
+                <p>Pricing is set per project and depends on the size, the braille code, and the deadline. Send a request and we will provide a quote before any work begins.</p>
+            </details>
+
+            <details>
+                <summary>Can I send files with my request?</summary>
+                <p>Please do not attach files or private information to the form. After we respond, we will arrange a secure way to share your materials.</p>
+            </details>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <p>© 2026 Braille-First Initiative. Built for the tactile web.</p>
+    </footer>
+
+</body>
+</html>

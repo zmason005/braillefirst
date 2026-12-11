@@ -49,6 +49,7 @@ body {
     /* Centers the nav items if you want them aligned with the 800px content */
     max-width: 800px;
     margin: 0 auto;
+    flex-wrap: wrap;
 }
 
 .main-nav a {
@@ -249,7 +250,7 @@ h1, h2, h3 {
 
 
 /* FORM STYLING */
-input, textarea {
+input, textarea, select {
     width: 100%;
     padding: 0.8rem;
     margin-top: 0.5rem;
@@ -283,4 +284,38 @@ input, textarea {
 
 .skip-link:focus {
     top: 0;
+}
+
+/* SERVICES PAGE */
+.steps, .plain-list {
+    padding-left: 1.25rem;
+}
+
+.plain-list {
+    list-style: disc;
+}
+
+.steps li, .plain-list li {
+    margin-bottom: 0.75rem;
+}
+
+.notice {
+    border-left: 4px solid var(--gold);
+    padding-left: 1rem;
+    color: #e6e6e6;
+}
+
+.field-container {
+    margin-bottom: 1rem;
+}
+
+details {
+    border-top: 1px solid var(--border);
+    padding: 0.75rem 0;
+}
+
+summary {
+    color: var(--gold);
+    font-weight: bold;
+    cursor: pointer;
 }
